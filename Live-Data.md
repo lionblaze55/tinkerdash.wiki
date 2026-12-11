@@ -1,4 +1,3 @@
-# Live data
 
 The Live data tab lists every value your car can provide right now, grouped by category (Engine, Fuel, Temperatures, Oxygen sensors, Turbo & diesel, Status, Calculated, Phone sensors, Custom, CAN bus).
 

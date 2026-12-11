@@ -1,4 +1,3 @@
-# Calculated values
 
 Some of the most useful numbers aren't reported by the car directly. Tinkerdash works them out from the sensors it can read, using whichever source your car supports best. They appear in the **Calculated** group in [Live data](Live-Data) and can go on any dashboard.
 

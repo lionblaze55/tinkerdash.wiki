@@ -1,4 +1,3 @@
-# Automation and integrations
 
 **More › Automation & sharing** covers starting automatically with your car, the home-screen widget, and sending live data to other apps or your own server.
 

@@ -1,4 +1,3 @@
-# Dashboards
 
 The Dashboard tab holds pages of gauges. Swipe or tap the page chips at the top to switch pages. A new install has three pages:
 

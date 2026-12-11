@@ -1,4 +1,3 @@
-# Vehicle profiles
 
 A profile holds the figures about your car that the ECU doesn't report but some calculations need. Find them under **More › Vehicles**. Tap a profile to make it the active one (marked with a green dot), tap **Edit** to change it, or **Add vehicle** to create another. When you're connected, a new profile picks up the car's VIN. Calculations always use the active profile.
 

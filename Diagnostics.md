@@ -1,4 +1,3 @@
-# Diagnostics
 
 The Diagnose tab reads the car's trouble codes and readiness as soon as you open it while connected. **Rescan** reads them again.
 

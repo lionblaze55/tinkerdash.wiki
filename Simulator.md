@@ -1,4 +1,3 @@
-# Simulator
 
 Tinkerdash has a built-in simulated adapter, so you can try every screen without hardware, and so the code can be tested without a car. Open the connect sheet and pick one of the three options under **No adapter?**
 

@@ -1,4 +1,3 @@
-# Custom PIDs
 
 The standard OBD-II PIDs cover engine basics. Car makers expose much more through their own requests: transmission temperature, boost targets, oil temperature on cars that don't report it as a standard PID, DPF soot load and so on. Custom PIDs let you read these.
 

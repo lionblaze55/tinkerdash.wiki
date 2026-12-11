@@ -1,4 +1,3 @@
-# Building and testing
 
 ## Requirements
 

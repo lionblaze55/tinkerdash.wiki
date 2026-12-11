@@ -1,4 +1,3 @@
-# Choosing an adapter
 
 Tinkerdash works with adapters that speak the ELM327 command set. That covers nearly every consumer OBD adapter: genuine ELM327 chips, OBDLink and other STN-based adapters, and the many clones built on PIC18 microcontrollers.
 

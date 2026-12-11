@@ -1,4 +1,3 @@
-# FAQ
 
 **Is it really free?**
 Yes. Tinkerdash is open source under the GPL-3.0 licence, with no ads, no paid features and no accounts. If it helps you, you can [support it on Ko-fi](https://ko-fi.com/lionblaze55).

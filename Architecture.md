@@ -1,4 +1,3 @@
-# Architecture
 
 Tinkerdash is a single-module Android app written in Kotlin with Jetpack Compose. There's no dependency-injection framework, no database and no network backend; the code is meant to be read top to bottom.
 

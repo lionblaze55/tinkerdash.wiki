@@ -1,4 +1,3 @@
-# Heavy-duty trucks (J1939)
 
 Heavy-duty diesel trucks, buses and a lot of equipment use SAE J1939 instead of OBD-II. It runs on 29-bit CAN at 250 kbaud, usually through a round 9-pin Deutsch connector (you'll need a 9-pin to OBD-II adapter cable) or, on newer trucks, an OBD-style connector.
 

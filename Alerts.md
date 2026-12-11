@@ -1,4 +1,3 @@
-# Alerts
 
 An alert plays a tone and/or speaks a warning when a value goes above or below a limit you set, for example *"Coolant temperature high, 232 degrees"*. A small banner also slides in at the top of the screen for five seconds. It never covers your gauges.
 

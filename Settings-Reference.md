@@ -1,4 +1,3 @@
-# Settings reference
 
 All settings are in **More › Settings** unless noted. Changes take effect immediately, except connection settings, which apply from the next connection.
 

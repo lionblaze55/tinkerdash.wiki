@@ -1,4 +1,3 @@
-# Performance
 
 **More › Performance** has five tools: sprint timer, quarter mile, braking distance, road dyno and G-meter. The first four use the car's own speed sensor through the adapter. The G-meter uses the phone's accelerometer and works without an adapter.
 

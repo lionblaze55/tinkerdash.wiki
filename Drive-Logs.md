@@ -1,4 +1,3 @@
-# Drive logs
 
 Every connection is recorded automatically while **Record every drive** is on (More › Settings, on by default). The log is saved when you disconnect, and you'll find it in the **Logs** tab. Connections shorter than 15 seconds aren't kept, so a quick connect and disconnect doesn't clutter the list.
 

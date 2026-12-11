@@ -1,4 +1,3 @@
-# Troubleshooting
 
 ## Can't connect to the adapter
 

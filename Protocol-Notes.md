@@ -1,4 +1,3 @@
-# Protocol notes
 
 Notes on the protocols Tinkerdash speaks and the real-world quirks the code works around. Useful when reading `core/elm`, `core/obd` and `core/transport`.
 

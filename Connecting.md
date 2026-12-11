@@ -1,4 +1,3 @@
-# Connecting
 
 Tap the status pill in the top right of any screen to open the connect sheet.
 

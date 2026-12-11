@@ -1,4 +1,3 @@
-# CAN bus and DBC files
 
 Modern cars broadcast far more on their CAN bus than OBD-II exposes: individual wheel speeds, steering angle, brake pedal, gear, door status. These messages aren't requested; the car's modules send them continuously to each other. **More › CAN bus monitor** lets you watch that traffic and, with a DBC file, turn it into gauges.
 

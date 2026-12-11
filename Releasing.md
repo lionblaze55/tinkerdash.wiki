@@ -1,4 +1,3 @@
-# Releasing
 
 Releases are built and published by GitHub Actions. You never build a release APK by hand.
 

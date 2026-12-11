@@ -1,4 +1,3 @@
-# Tinkerdash wiki
 
 Tinkerdash is a free, open-source OBD-II app for Android. It connects to an ELM327-compatible adapter over Bluetooth Classic, Bluetooth LE or Wi-Fi, and gives you live gauges, trouble codes, drive logs and performance timers.
 

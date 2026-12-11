@@ -1,4 +1,3 @@
-# Advanced diagnostics
 
 These sections sit below the basic diagnostics on the Diagnose tab. Each one reads on demand, because the requests pause live data for a few seconds to a minute.
 

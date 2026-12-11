@@ -1,4 +1,3 @@
-# Code recipes
 
 Step-by-step guides for the most common changes. Paths are relative to `app/src/main/java/dev/tinkerdash/obd/`.
 
