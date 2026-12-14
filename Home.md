@@ -16,6 +16,7 @@ This wiki covers what every screen does and how it works under the hood. If you'
 | [Diagnostics](Diagnostics) | Trouble codes, clearing codes, readiness, freeze frame, vehicle info |
 | [Advanced diagnostics](Advanced-Diagnostics) | All-module scan, Mode 06 test results, Mode 05, Mode 09 |
 | [Drive logs](Drive-Logs) | Recording, the log viewer, route maps, CSV export and replay |
+| [Terrain and fuel use](Terrain-and-Fuel) | Climb, road grade, and expected vs actual fuel per drive |
 | [Performance](Performance) | 0–60, quarter mile, braking, road dyno and G-meter |
 | [Vehicle profiles](Vehicle-Profiles) | Engine size, tank, weight and drag, and what they're used for |
 | [Alerts](Alerts) | Tone and voice warnings when a value crosses a limit |
